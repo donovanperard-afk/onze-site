@@ -32,7 +32,7 @@
         "L",
         "XL"
       ],
-      "href": "/onze-site/shop/t-shirt-blanc/?v=r17",
+      "href": "/shop/t-shirt-blanc/?v=r17",
       "teeSource": "Object_2",
       "hangerSource": "Blank tee 3 Object_5.003"
     },
@@ -52,7 +52,7 @@
         "L",
         "XL"
       ],
-      "href": "/onze-site/shop/t-shirt-noir/?v=r17",
+      "href": "/shop/t-shirt-noir/?v=r17",
       "teeSource": "Blank tee 2 Object_2",
       "hangerSource": "Blank tee 3 Object_5.004"
     },
@@ -72,7 +72,7 @@
         "L",
         "XL"
       ],
-      "href": "/onze-site/shop/t-shirt-blanc/?v=r17",
+      "href": "/shop/t-shirt-blanc/?v=r17",
       "teeSource": "Blank tee 3 Object_2",
       "hangerSource": "Blank tee 3 Object_5.001"
     },
@@ -92,7 +92,7 @@
         "L",
         "XL"
       ],
-      "href": "/onze-site/shop/t-shirt-noir/?v=r17",
+      "href": "/shop/t-shirt-noir/?v=r17",
       "teeSource": "Blank tee 4 Object_2",
       "hangerSource": "Blank tee 3 Object_5.006"
     },
@@ -112,7 +112,7 @@
         "L",
         "XL"
       ],
-      "href": "/onze-site/shop/t-shirt-blanc/?v=r17",
+      "href": "/shop/t-shirt-blanc/?v=r17",
       "teeSource": "Blank tee 5 Object_2",
       "hangerSource": "Blank tee 3 Object_5.005"
     },
@@ -132,7 +132,7 @@
         "L",
         "XL"
       ],
-      "href": "/onze-site/shop/t-shirt-noir/?v=r17",
+      "href": "/shop/t-shirt-noir/?v=r17",
       "teeSource": "Blank tee 6 Object_2",
       "hangerSource": "Blank tee 3 Object_5.002"
     }
@@ -9341,9 +9341,9 @@
     "compression": "Full source dimensions; adaptive texture encodings, scene-linear SQRT fixed-range lightmaps, originals immutable."
   },
   "sourceHashes": {
-    "/onze-site/home/kit/work/vestiaire/bake-ready-lighting-v2/vestiaire-lighting-v2.blend": "d88da7943a44498847f7ee5d0eaef8301387fabf7204897797045948d30274e2",
-    "/onze-site/home/kit/work/vestiaire/bake-ready-lighting-v2/atlas-manifest.json": "16be8e8e5b04207c7b7d8ccbab37d430dec8901ac0fb768a536c7cc56c63f2a3",
-    "/onze-site/home/kit/work/vestiaire/r14/tee-placement-v3.blend": "2c767d1f99f8058ed206477559981bb6d7d989e21b8ee2b76208d3fc0698a444"
+    "/home/kit/work/vestiaire/bake-ready-lighting-v2/vestiaire-lighting-v2.blend": "d88da7943a44498847f7ee5d0eaef8301387fabf7204897797045948d30274e2",
+    "/home/kit/work/vestiaire/bake-ready-lighting-v2/atlas-manifest.json": "16be8e8e5b04207c7b7d8ccbab37d430dec8901ac0fb768a536c7cc56c63f2a3",
+    "/home/kit/work/vestiaire/r14/tee-placement-v3.blend": "2c767d1f99f8058ed206477559981bb6d7d989e21b8ee2b76208d3fc0698a444"
   },
   "compressionAudit": "../r17c/encodingmanifest.json"
 }
